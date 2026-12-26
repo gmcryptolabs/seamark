@@ -10,7 +10,7 @@
 
 [![Seamark website](docs/shots/home-desktop.png)](https://seamark.gmcrypto.work)
 
-Seamark was called Orbit Trust until 26 December 2026. The repository, the web address and the contract packages keep the old name, so links still work and the published code still matches what runs on testnet.
+Seamark was called Orbit Trust until 26 December 2026. The contract packages keep the old name, so the published code still matches what runs on testnet.
 
 Built for [Stellar Hacks: Full Orbit](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail). Runs on Stellar testnet: [contract IDs](deployments/testnet.md).
 
