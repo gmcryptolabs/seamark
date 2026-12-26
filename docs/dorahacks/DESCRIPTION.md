@@ -10,7 +10,7 @@ A Stellar address tells you nothing about who is behind it. **Seamark** does. Sh
 
 ---
 
-## Try it in one minute
+## Try it in two minutes
 
 1. Open the [attack lab](https://seamark.gmcrypto.work/#lab) and press **Play the whole attack**.
 2. Bots vouch for each other, then ask to be paid. The contract says no.
