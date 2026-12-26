@@ -6,7 +6,7 @@ A Stellar address tells you nothing about who is behind it. **Seamark** does. Sh
 
 ### [Attack it yourself, no wallet needed](https://seamark.gmcrypto.work/#lab)
 
-[Open the app](https://seamark.gmcrypto.work/app.html) | [Judge tour, 3 min](https://seamark.gmcrypto.work/judge.html) | [Docs](https://seamark.gmcrypto.work/docs.html) | [Video, 2 min](https://youtu.be/NC2DObykWjs) | [Code](https://github.com/gmcryptolabs/seamark)
+[Open the app](https://seamark.gmcrypto.work/app.html) | [Judge tour, 3 min](https://seamark.gmcrypto.work/judge.html) | [Docs](https://seamark.gmcrypto.work/docs.html) | [Video, 1 min](https://youtu.be/pwvHQETnV-c) | [Code](https://github.com/gmcryptolabs/seamark)
 
 ---
 

@@ -6,7 +6,7 @@
 
 **Know who you're paying on Stellar.** Seamark is a web of trust on Soroban. Trusted people vouch for people, and any app, agent or contract can check an address with one call before money moves.
 
-[Website](https://seamark.gmcrypto.work) · [App](https://seamark.gmcrypto.work/app.html) · [Docs](https://seamark.gmcrypto.work/docs.html) · [Attack lab](https://seamark.gmcrypto.work/#lab) · [3-minute tour for judges](https://seamark.gmcrypto.work/judge.html) · [Demo video, 2 min](https://youtu.be/NC2DObykWjs)
+[Website](https://seamark.gmcrypto.work) · [App](https://seamark.gmcrypto.work/app.html) · [Docs](https://seamark.gmcrypto.work/docs.html) · [Attack lab](https://seamark.gmcrypto.work/#lab) · [3-minute tour for judges](https://seamark.gmcrypto.work/judge.html) · [Demo video, 1 min](https://youtu.be/pwvHQETnV-c)
 
 [![Seamark website](docs/shots/home-desktop.png)](https://seamark.gmcrypto.work)
 
@@ -195,7 +195,7 @@ The website in [`docs/`](docs) has no build step: `cd docs && python3 -m http.se
 - [x] Trusted-only airdrop and human poll consumers
 - [x] Web app: Varial (formerly Freighter) wallet, vouch / claim / vote, address check, live graph
 - [x] v2: per-account storage, incremental updates with `MAX_HOPS`, anti-griefing voucher cap, admin rotation, paginated member index, airdrop end/withdraw, poll end, event feed, SRI on CDN scripts
-- [x] Demo video (2 min): https://youtu.be/NC2DObykWjs
+- [x] Demo video (1 min): https://youtu.be/pwvHQETnV-c
 - [x] Trusted-only spend policy for payment agents (x402 v2 payment requirements), with a real testnet payment
 - [x] AGENTS.md and one-command demo (`bash scripts/demo.sh`)
 - [x] Trust Pay: the check enforced on chain, for one payee or a batch of 20

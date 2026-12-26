@@ -6,7 +6,7 @@
 - **GitHub:** https://github.com/gmcryptolabs/seamark
 - **Website:** https://seamark.gmcrypto.work
 - **Tour for judges:** https://seamark.gmcrypto.work/judge.html
-- **Video:** https://youtu.be/NC2DObykWjs
+- **Video:** https://youtu.be/pwvHQETnV-c
 - **Lettering:** [docs/brand](../brand)
 - **Logo:** https://raw.githubusercontent.com/gmcryptolabs/seamark/main/docs/dorahacks/logo.png
 - **Contact:** https://x.com/gmcryptowork
