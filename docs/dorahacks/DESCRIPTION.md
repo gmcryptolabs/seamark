@@ -113,4 +113,4 @@ Seamark was submitted as Orbit Trust. The repository and web address keep that n
 
 All code was written during the hackathon. The idea is the same as our earlier Vouchbook entry on Gno, written fresh in Rust for Soroban.
 
-Built by GM Crypto!. https://x.com/gmcryptowork
+Contact: https://x.com/gmcryptowork

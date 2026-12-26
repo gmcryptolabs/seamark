@@ -207,4 +207,4 @@ The website in [`docs/`](docs) has no build step: `cd docs && python3 -m http.se
 - Next: a smart-account policy, so the account itself refuses untrusted payees; a shared admin for seeds; the full x402 round trip
 
 ## License
-MIT. Made by GM Crypto! (https://x.com/gmcryptowork). Same idea as our Vouchbook entry on Gno, written fresh in Rust for Soroban during this hackathon.
+MIT. Contact: https://x.com/gmcryptowork. Same idea as our Vouchbook entry on Gno, written fresh in Rust for Soroban during this hackathon.
