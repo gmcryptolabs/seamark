@@ -256,7 +256,7 @@ else console.log(answer.reason); // "payee is not trusted by Seamark"</pre></div
 <p>The <b>MCP server</b> gives an assistant two tools. <code>check_address</code> says yes or no, how far the address is from a seed and who vouches for it. <code>compare_addresses</code> catches look-alikes. It holds no keys and can’t move money. If the network doesn’t answer, it tells the assistant to treat the address as not trusted.</p>
 </div><div class="show">
 <div class="code" data-tabs>
-<pre data-lang="JavaScript">// npm install ./orbit-trust/sdk
+<pre data-lang="JavaScript">// npm install ./seamark/sdk
 import { Seamark } from "seamark";
 
 const seamark = new Seamark();              // Stellar testnet
@@ -264,19 +264,19 @@ await seamark.hops(payee);                     // 0 to 4, or null for a stranger
 await seamark.isTrusted(payee, 2);             // true or false
 await seamark.vouchers(payee);                 // who stands behind it
 seamark.payOperation({ from, to: payee, token, amount: 10_000_000n, maxHops: 2 });</pre>
-<pre data-lang="Rust">// seamark-gate = { path = "../orbit-trust/crates/seamark-gate" }
+<pre data-lang="Rust">// seamark-gate = { path = "../seamark/crates/seamark-gate" }
 pub fn claim(env: Env, who: Address) {
     who.require_auth();
     seamark_gate::require_trusted(&amp;env, &amp;trust, &amp;who, 2); // at most 2 hops
     // your code
 }</pre>
-<pre data-lang="AI assistant (MCP)">// npm install --prefix orbit-trust/sdk
-// npm install --prefix orbit-trust/mcp
+<pre data-lang="AI assistant (MCP)">// npm install --prefix seamark/sdk
+// npm install --prefix seamark/mcp
 {
   "mcpServers": {
     "seamark": {
       "command": "node",
-      "args": ["/path/to/orbit-trust/mcp/server.js"]
+      "args": ["/path/to/seamark/mcp/server.js"]
     }
   }
 }</pre>
@@ -441,7 +441,7 @@ for (const e of events) console.log(S.scValToNative(e.topic[0]), S.scValToNative
 </div><div class="show">
 <div class="code" data-tabs>
 <pre data-lang="Test">git clone https://github.com/gmcryptolabs/seamark
-cd orbit-trust
+cd seamark
 rustup target add wasm32v1-none
 stellar contract build     # build first, some tests load the compiled contract
 cargo test                 # 36 tests
@@ -479,7 +479,7 @@ python3 -m http.server 8080
 </ul></div></section>
 <section id="faq"><div class="wrap row2 "><div class="say">
 <h2>Questions</h2>
-<p>Something missing? Write to <a href="mailto:https://x.com/gmcryptowork">https://x.com/gmcryptowork</a> or open an issue on <a href="https://github.com/gmcryptolabs/seamark/issues">GitHub</a>.</p>
+<p>Something missing? Write to <a href="https://x.com/gmcryptowork">@gmcryptowork on X</a> or open an issue on <a href="https://github.com/gmcryptolabs/seamark/issues">GitHub</a>.</p>
 </div><div class="show">
 <details><summary>How do I get trusted?</summary><p>Ask two people who are already trusted to vouch for your address. They can do it in the app under You.</p></details>
 <details><summary>Why two vouches and not one?</summary><p>With one, a single hacked or bribed account could let in anyone. With two, an attacker needs two trusted accounts that agree to cheat.</p></details>
@@ -491,5 +491,5 @@ python3 -m http.server 8080
 </div>
 </main>
 <dialog class="finder" id="finder" aria-label="Find in the docs"><input id="find-q" type="search" placeholder="Function, error, event or topic" autocomplete="off" aria-label="Find in the docs"><ul id="find-list"></ul></dialog>
-<footer><div class="wrap"><p class="fine" style="margin-top:0">Seamark runs on Stellar testnet with test money only. <a href="./">Home</a>, <a href="app.html">App</a>, <a href="https://github.com/gmcryptolabs/seamark">Source, MIT</a>, <a href="mailto:https://x.com/gmcryptowork">https://x.com/gmcryptowork</a></p></div></footer>
+<footer><div class="wrap"><p class="fine" style="margin-top:0">Seamark runs on Stellar testnet with test money only. <a href="./">Home</a>, <a href="app.html">App</a>, <a href="https://github.com/gmcryptolabs/seamark">Source, MIT</a>, <a href="https://x.com/gmcryptowork">@gmcryptowork on X</a></p></div></footer>
 </body></html>
